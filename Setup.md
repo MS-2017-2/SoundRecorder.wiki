@@ -4,3 +4,8 @@ Download and install [Android Studio](https://www.google.com.br/url?sa=t&rct=j&q
 
 # Android Emulator
 We recommend using [Genymotion](https://www.genymotion.com/) to emulate an Android device.
+
+
+## AGES' notebooks with working development environment
+
+None (AYY) 
