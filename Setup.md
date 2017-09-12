@@ -8,4 +8,4 @@ We recommend using [Genymotion](https://www.genymotion.com/) to emulate an Andro
 
 ## AGES' notebooks with working development environment
 
-None (AYY) 
+WIP: 04, 24. 
